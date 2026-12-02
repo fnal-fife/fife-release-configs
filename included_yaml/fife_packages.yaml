@@ -23,7 +23,7 @@ packages:
     - '@v1_4'
   metacat:
     require:
-    - '@4.1.4'
+    - '@4.1.6'
   poms-client:
     require:
     - '@4.5.2'
@@ -32,7 +32,7 @@ packages:
     - '@4.5.1'
   py-rucio-clients:
     require:
-    - '@38.5.1'
+    - '@41.5.3'
   sam-web-client:
     require:
     - '@3.6'
